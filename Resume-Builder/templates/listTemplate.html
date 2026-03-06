@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+<!-- changing title of page -->
+
+{% block title %}
+List Resume
+{% endblock title %}
+
+{% block body %}
+
+{% load static %}
+<div class="card-deck">
+
+
+
+  <!-- if resume is created display info of that resume and option to view that resume -->
+
+  <div class="container-fluid pt-5 pb-3">
+    <div class="row">
+      <div class="col-sm-3"> </div>
+      <div class="col-sm-6 d-flex justify-content-center">
+        <div class="card" style="width: 20rem;">
+          <div class="card">
+            <img class="card-img-top" src="{% static '/images/resume1.png' %}" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title">Free Template</h5>
+            </div>
+            <div class="card-footer text-center">
+              <a href="/resume/{{id}}" class="btn btn-success"> Choose Template</a>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-3"> </div>
+    </div>
+  </div>
+  <div class="container-fluid pt-5 pb-3">
+    <div class="row">
+      <div class="col-sm-3"> </div>
+      <div class="col-sm-6 d-flex justify-content-center">
+        <div class="card" style="width: 20rem;">
+          <div class="card">
+            <img class="card-img-top" src="{% static '/images/resume2.png' %}" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title">Premium Template</h5>
+              
+            </div>
+            <div class="card-footer text-center">
+              <a href="/resume2/{{id}}" class="btn btn-success"> Choose Template</a>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-3"> </div>
+    </div>
+  </div>
+
+  <!-- if no resume created, display this -->
+
+
+
+
+  {% endblock body %}
